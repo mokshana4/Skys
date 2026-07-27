@@ -1,0 +1,52 @@
+/* ==========================
+   RESET
+========================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================
+   VARIABLES
+========================== */
+
+:root{
+
+    --sky:#0f1b2d;
+    --sky2:#1a2f4a;
+
+    --card:rgba(255,255,255,0.06);
+    --card-border:rgba(255,255,255,0.10);
+
+    --accent:#f0c040;
+
+    --text:#e8edf5;
+    --muted:rgba(232,237,245,.5);
+
+    --radius:20px;
+
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+
+    font-family:'DM Sans',sans-serif;
+
+    background:var(--sky);
+
+    color:var(--text);
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    transition:background 1.2s ease;
+
+}

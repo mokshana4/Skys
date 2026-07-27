@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Real-Time Weather Application</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="sky-bg" id="skyBg"></div>
+
+    <div class="stars" id="stars"></div>
+
+    <div class="container">
+
+        <header>
+
+            <div class="brand">
+                ☁ Skys
+            </div>
+
+            <div class="tagline">
+                Your personal weather companion
+            </div>
+
+            <div class="search-wrap">
+
+                <input
+                    class="search-input"
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search a city... e.g. Tokyo, Mumbai"
+                    autocomplete="off">
+
+                <button
+                    class="search-btn"
+                    id="searchBtn">
+
+                    Search
+
+                </button>
+
+            </div>
+
+            <div class="controls">
+
+                <button
+                    class="toggle-unit active"
+                    id="btnC">
+
+                    °C
+
+                </button>
+
+                <button
+                    class="toggle-unit"
+                    id="btnF">
+
+                    °F
+
+                </button>
+
+                <div
+                    class="history"
+                    id="historyChips">
+
+                </div>
+
+            </div>
+
+            <div
+                class="error-msg"
+                id="errorMsg">
+
+            </div>
+
+        </header>
+
+        <!-- Loading -->
+
+        <div
+            class="loading"
+            id="loading">
+
+            <div class="spinner"></div>
+
+            Fetching weather data...
+
+        </div>
+
+        <!-- Weather -->
+
+        <div
+            class="weather-section"
+            id="weatherSection">
+
+            <!-- Main Card -->
+
+            <div class="main-card">
+
+                <div>
+
+                    <span
+                        class="weather-icon"
+                        id="mainIcon">
+
+                        ⛅
+
+                    </span>
+
+                    <div
+                        class="city-name"
+                        id="cityName">
+
+                        —
+
+                    </div>
+
+                    <div
+                        class="city-country"
+                        id="cityCountry">
+
+                    </div>
+
+                    <div
+                        class="condition-text"
+                        id="conditionText">
+
+                    </div>
+
+                </div>
+
+                <div class="temp-display">
+
+                    <div
+                        class="temp-big"
+                        id="tempBig">
+
+                        —
+
+                    </div>
+
+                    <div
+                        class="feels-like"
+                        id="feelsLike">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Weather Stats -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">💧</div>
+
+                    <div class="stat-label">
+                        Humidity
+                    </div>
+
+                    <div
+                        class="stat-value"
+                        id="statHumidity">
+
+                        —
+
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">💨</div>
+
+                    <div class="stat-label">
+                        Wind Speed
+                    </div>
+
+                    <div
+                        class="stat-value"
+                        id="statWind">
+
+                        —
+
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">👁️</div>
+
+                    <div class="stat-label">
+                        Visibility
+                    </div>
+
+                    <div
+                        class="stat-value"
+                        id="statVis">
+
+                        —
+
+                    </div>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">🌡️</div>
+
+                    <div class="stat-label">
+                        Pressure
+                    </div>
+
+                    <div
+                        class="stat-value"
+                        id="statPressure">
+
+                        —
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Forecast -->
+
+            <div class="section-title">
+
+                5-Day Forecast
+
+            </div>
+
+            <div
+                class="forecast-grid"
+                id="forecastGrid">
+
+            </div>
+
+            <!-- Chart -->
+
+            <div class="section-title">
+
+                Temperature Trend
+
+            </div>
+
+            <div class="chart-wrap">
+
+                <canvas
+                    id="tempChart"
+                    height="100">
+
+                </canvas>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Chart.js -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+
+    <!-- JavaScript -->
+
+    <script src="js/config.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

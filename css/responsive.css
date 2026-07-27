@@ -1,0 +1,57 @@
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:768px){
+
+    .container{
+
+        padding:30px 20px 60px;
+
+    }
+
+    .search-wrap{
+
+        flex-direction:column;
+
+    }
+
+    .search-btn{
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:500px){
+
+    .main-card{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .temp-display{
+
+        text-align:left;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .forecast-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
